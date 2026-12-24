@@ -2,14 +2,16 @@
 
 [Overview](../README.md)
 
-Memex for Mac is the primary application, used to build and maintain an archive. The same updates apply to Windows. Each release below links to a page with its changes and compatibility requirements.
+Memex for Mac is the primary application, used to build and maintain an archive. Memex is also available for Windows. Each release below links to a page with its changes and compatibility requirements, including the platforms it is for.
 
-**Current release:** [1.2.66](releases/1.2.66.md), December 22, 2026
+**Current release for Mac:** [1.2.74](releases/1.2.74.md), December 24, 2026<br>
+**Current release for Windows:** [1.2.66](releases/1.2.66.md), December 22, 2026
 
 ## December 2026
 
 | Version | Release | Date |
 |---|---|---|
+| [1.2.74](releases/1.2.74.md) | **Guided imports and safer saving**<br>Brings in scans together with their text, protects every item during imports and saving, and makes reading, searching and settings clearer. | Dec 24 |
 | [1.2.66](releases/1.2.66.md) | **Sharper text on Windows**<br>A refinement release for the Windows edition, with clearer text, more consistent controls and stronger application protection. | Dec 22 |
 | [1.2.64](releases/1.2.64.md) | **Protection and visual refinements**<br>Strengthens the installed application and refines the look of the main screens. | Dec 22 |
 | [1.2.63](releases/1.2.63.md) | **Mac menus and refinements**<br>Right-click menus and the window's File, View and Help menus now use standard Mac menus, with refinements to the Escape key. | Dec 22 |

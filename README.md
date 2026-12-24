@@ -30,6 +30,14 @@ General file storage treats a scanned letter as an image with a file name. Memex
 
 ## What's new
 
+**Mac 1.2.74**
+- A built-in guide and sample folder for importing scans together with their text files
+- Free imports for scans whose text files have labels, without automated reading
+- A reading quality setting for easier or more difficult handwriting
+- Items with identical scans are now kept separate during an import, and interrupted imports and saves keep what arrived
+- Search that allows for old spellings, larger text sizes and Undo
+- Printing the open item with Command-P
+
 **Windows 1.2.66**
 - Sharper text throughout the application, including on displays that use Windows scaling
 - Corrections to PDF pages, cropping, HEIC photographs and sorting by date
@@ -43,8 +51,8 @@ General file storage treats a scanned letter as an image with a file name. Memex
 
 | Edition | Version | Released | Highlights | History |
 |---|---|---|---|---|
+| **Memex for Mac** | [1.2.74](mac/releases/1.2.74.md) | December 24, 2026 | Guided imports and safer saving | [76 releases](mac/README.md) |
 | **Memex for Windows** | [1.2.66](mac/releases/1.2.66.md) | December 22, 2026 | Sharper text on Windows | [76 releases](mac/README.md) |
-| **Memex for Mac** | [1.2.64](mac/releases/1.2.64.md) | December 22, 2026 | Protection and visual refinements | [75 releases](mac/README.md) |
 | **Memex for iPad** | [1.0 (202611132054)](ipad/releases/1.0-202611132054.md) | November 13, 2026 | Collection switching | [9 releases](ipad/README.md) |
 
 ## Features
@@ -76,7 +84,7 @@ General file storage treats a scanned letter as an image with a file name. Memex
 
 ## Compatibility
 
-Memex runs on both Mac and Windows, and an archive made on one opens on the other. The library, search, Timeline and reader are on both.
+Memex runs on both Mac and Windows, and an archive made on one opens on the other. The library, search, Timeline and reader are on both. The features listed under Mac 1.2.74 are currently available on Mac only.
 
 | Edition | Runs on |
 |---|---|
