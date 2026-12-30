@@ -4,13 +4,21 @@
 
 Memex for Mac is the primary application, used to build and maintain an archive. Memex is also available for Windows. Each release below links to a page with its changes and compatibility requirements, including the platforms it is for.
 
-**Current release for Mac:** [1.2.74](releases/1.2.74.md), December 24, 2026<br>
-**Current release for Windows:** [1.2.66](releases/1.2.66.md), December 22, 2026
+**Current release for Mac:** [1.2.82](releases/1.2.82.md), December 28, 2026<br>
+**Current release for Windows:** [1.2.81](releases/1.2.81.md), December 28, 2026
 
 ## December 2026
 
 | Version | Release | Date |
 |---|---|---|
+| [1.2.82](releases/1.2.82.md) | **Memex for Mac, brought up to date**<br>Brings the improvements from Windows releases 1.2.75 to 1.2.81 to the Mac, with better coin pictures, broader search and further Undo. | Dec 28 |
+| [1.2.81](releases/1.2.81.md) | **Dates with only a year**<br>Records exactly what is known about an item's date. | Dec 28 |
+| [1.2.80](releases/1.2.80.md) | **Timeline and picture refinements**<br>A smaller release that polishes pictures, the Timeline and the crop window. | Dec 28 |
+| [1.2.79](releases/1.2.79.md) | **Dependable opening and importing**<br>Improves how files are opened, imported and explained when something is wrong with them. | Dec 28 |
+| [1.2.78](releases/1.2.78.md) | **Drag, select and play**<br>Organizes several items at once and plays recordings beside their transcripts. | Dec 28 |
+| [1.2.77](releases/1.2.77.md) | **Small windows and backup reminders**<br>Fits every part of Memex into a small window and helps keep backups current. | Dec 27 |
+| [1.2.76](releases/1.2.76.md) | **Refined Windows layout**<br>Makes better use of large and small windows, and follows the light or dark appearance throughout. | Dec 27 |
+| [1.2.75](releases/1.2.75.md) | **Windows feature update**<br>Brings the Windows edition level with Memex for Mac 1.2.74, with better handling of photographs, large PDFs and long lists. | Dec 24 |
 | [1.2.74](releases/1.2.74.md) | **Guided imports and safer saving**<br>Brings in scans together with their text, protects every item during imports and saving, and makes reading, searching and settings clearer. | Dec 24 |
 | [1.2.66](releases/1.2.66.md) | **Sharper text on Windows**<br>A refinement release for the Windows edition, with clearer text, more consistent controls and stronger application protection. | Dec 22 |
 | [1.2.64](releases/1.2.64.md) | **Protection and visual refinements**<br>Strengthens the installed application and refines the look of the main screens. | Dec 22 |

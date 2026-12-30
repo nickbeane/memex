@@ -30,30 +30,34 @@ General file storage treats a scanned letter as an image with a file name. Memex
 
 ## What's new
 
-**Mac 1.2.74**
-- A built-in guide and sample folder for importing scans together with their text files
-- Free imports for scans whose text files have labels, without automated reading
-- A reading quality setting for easier or more difficult handwriting
-- Items with identical scans are now kept separate during an import, and interrupted imports and saves keep what arrived
-- Search that allows for old spellings, larger text sizes and Undo
-- Printing the open item with Command-P
+**Mac, Windows and iPad**
+- Dates that record only a year, when that is all that is known
+- Drag one or many items onto a folder or tag, with Undo
+- Films and voice recordings that play beside their transcripts
 
-**Windows 1.2.66**
-- Sharper text throughout the application, including on displays that use Windows scaling
-- Corrections to PDF pages, cropping, HEIC photographs and sorting by date
+**Mac 1.2.82**
+- Coins centered and shown whole, and proof sets shown with their case
+- Search that finds dates and allows for swapped letters
+- Undo that goes back several steps
+- Folder backups that continue after an interruption and copy only new files
+- Full keyboard use and improved VoiceOver descriptions
 
-**Mac and Windows, recent releases**
-- Clearer item pages, consistent icons and better-aligned printing
-- Automatic recovery if an archive's catalogue is damaged
-- Recently Deleted, for restoring items removed by mistake
-- A side-by-side reader for a scan and its transcript
-- Browsing several folders as one collection
+**Windows 1.2.75 to 1.2.81**
+- Guided imports that bring in scans together with their text files
+- A layout that suits large screens and small windows, in light or dark
+- Selection of several items at once, and quicker adding
+- Library pictures that appear at once, and a reminder when a backup is due
+
+**iPad 1.0 (202612290800)**
+- Search everything, with the words around each match
+- Text and Word files that open inside Memex
+- Safer imports, with a choice of collection
 
 | Edition | Version | Released | Highlights | History |
 |---|---|---|---|---|
-| **Memex for Mac** | [1.2.74](mac/releases/1.2.74.md) | December 24, 2026 | Guided imports and safer saving | [76 releases](mac/README.md) |
-| **Memex for Windows** | [1.2.66](mac/releases/1.2.66.md) | December 22, 2026 | Sharper text on Windows | [76 releases](mac/README.md) |
-| **Memex for iPad** | [1.0 (202611132054)](ipad/releases/1.0-202611132054.md) | November 13, 2026 | Collection switching | [9 releases](ipad/README.md) |
+| **Memex for Mac** | [1.2.82](mac/releases/1.2.82.md) | December 28, 2026 | Memex for Mac, brought up to date | [77 releases](mac/README.md) |
+| **Memex for Windows** | [1.2.81](mac/releases/1.2.81.md) | December 28, 2026 | Dates with only a year | [83 releases](mac/README.md) |
+| **Memex for iPad** | [1.0 (202612290800)](ipad/releases/1.0-202612290800.md) | December 29, 2026 | Search, dates and organizing | [11 releases](ipad/README.md) |
 
 ## Features
 
@@ -61,9 +65,11 @@ General file storage treats a scanned letter as an image with a file name. Memex
 |---|---|
 | **Automated reading** | Transcribes handwriting and print, summarizes each item, and identifies people, places, dates and postal markings. Optional, and used only at your request. |
 | **Fact checking** | Compares catalogue details with published sources and shows where each finding came from. |
-| **Full-text search** | Finds words inside every document and shows them in context. |
-| **Timeline** | Presents a collection by date, with filters for people, tags and item types. |
-| **Organization** | Combines folders, tags, colors and item types, including types you define. |
+| **Full-text search** | Finds words inside every document, allows for old spellings, and shows matches in context. |
+| **Timeline** | Presents a collection by date, with filters for people, tags and item types. A date can be a day or only a year. |
+| **Organization** | Combines folders, tags, colors and item types, including types you define. Drag items to file them, and undo any move. |
+| **Guided import** | Brings in a folder of scans together with their text files, with a built-in guide and samples to follow. |
+| **Films and recordings** | Plays films and voice recordings beside their transcripts. |
 | **Side-by-side reading** | Displays a scan next to its transcript or translation. |
 | **Printing** | Produces catalogue sheets, binder pages and lists, fitted to the page. |
 | **Backup and transfer** | Backs up collections of any size and moves complete archives between Mac, Windows and iPad. |
@@ -84,13 +90,13 @@ General file storage treats a scanned letter as an image with a file name. Memex
 
 ## Compatibility
 
-Memex runs on both Mac and Windows, and an archive made on one opens on the other. The library, search, Timeline and reader are on both. The features listed under Mac 1.2.74 are currently available on Mac only.
+Memex runs on both Mac and Windows, and an archive made on one opens on the other. The library, search, Timeline, reader and guided import are on both. The features listed under Mac 1.2.82 are newest on the Mac.
 
 | Edition | Runs on |
 |---|---|
-| **Mac** | Mac computers with Apple silicon (M1 or later) |
+| **Mac** | Mac computers with Apple silicon (M1 or later) and macOS 13 or later |
 | **Windows** | PCs with Windows 11 |
-| **iPad** | iPad, through Apple's TestFlight |
+| **iPad** | iPad with iPadOS 18 or later, through Apple's TestFlight |
 
 <p align="center">
   <img src="assets/library.png" width="49%" alt="The Memex library on iPad">

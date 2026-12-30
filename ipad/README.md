@@ -4,7 +4,14 @@
 
 Memex for iPad carries a complete archive for browsing, reading and printing. Releases are distributed through TestFlight and identified by build number, in the form year, month, day and time.
 
-**Current release:** [1.0 (202611132054)](releases/1.0-202611132054.md), November 13, 2026
+**Current release:** [1.0 (202612290800)](releases/1.0-202612290800.md), December 29, 2026
+
+## December 2026
+
+| Version | Release | Date |
+|---|---|---|
+| [1.0 (202612290800)](releases/1.0-202612290800.md) | **Search, dates and organizing**<br>Matches the newest desktop features, with broader search, dates that can be a year alone, and drag and drop. | Dec 29 |
+| [1.0 (202612241340)](releases/1.0-202612241340.md) | **Safer imports and saving**<br>Protects a collection during imports and saving, and makes the application easier to use with a keyboard or VoiceOver. | Dec 24 |
 
 ## November 2026
 
